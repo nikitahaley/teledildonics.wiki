@@ -1,6 +1,28 @@
 Changelog
 
-2015-04-11 r1
+# 2015-04-11 r2
+
+League of Legends
+- Added Winged Hussar Xin Zhao face :challenged:
+- Added Graves trailer face :gravesface:
+- Added le get out of my lane face :jayceface:, :getoutofmylane:
+- Added VALOR :valor:
+- Added "this person is a zed main do not trust" (large) :zedmain:
+- Added champion square icons for each champion except Valor. These icons are called with the champion name surrounded by colons (eg. :jayce: :leblanc: :swain:)
+- Changed "What are we doing on the bed" Tales of Valoran Riven to call with :rivenbed: and :swide: instead of :riven:
+- Changed Lulu dorito face to call with :luluface: instead of :lulu:
+
+Metal Gear
+- Added Sundowner face :invincible:
+- Added 200.0% health bar :200:
+
+Star Wars
+- Added Palpatine face :palpatine:, :unlimitedpower:
+
+Misc
+- Removed :vi: from berachs
+
+# 2015-04-11 r1
 
 Deus Ex
 - Adam Jensen face :jensen:
