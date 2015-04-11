@@ -1,6 +1,6 @@
-Changelog
+# Prerelease Changelog
 
-# 2015-04-11 r2
+## 2015-04-11
 
 League of Legends
 - Added Winged Hussar Xin Zhao face :challenged:
@@ -22,7 +22,7 @@ Star Wars
 Misc
 - Removed :vi: from berachs
 
-# 2015-04-11 r1
+## 2015-04-11
 
 Deus Ex
 - Adam Jensen face :jensen:
