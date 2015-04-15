@@ -1,5 +1,15 @@
 # Prerelease Changelog
 
+## 2015-04-15 UPDATE 3
+League of Legends
+- Added le balanced shadow man :shadowman:
+- Added sona comic stare :sonastare:
+- Added jayce comic stare :jaycestare:
+- Added huge anivia sunglasses face :acool:
+
+Personalities
+- Added froggen face :froggen:
+
 ## 2015-04-15 UPDATE 2
 World of Warcraft
 - Added Honorbuddy icon :honorbuddy:
