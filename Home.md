@@ -1,11 +1,18 @@
 # Prerelease Changelog
 
+## 2015-04-15 UPDATE 2
+World of Warcraft
+- Added Honorbuddy icon :honorbuddy:
+- Added belt icon :belts:
+
+Misc
+- Added deep skype icon :deepdicks:
+
 ## 2015-04-15
 League of Legends
 - Changed Rengar cat to call with :rengarcat: instead of :rengar: to fix conflict in issue 2
 
 ## 2015-04-11 UPDATE 2
-
 League of Legends
 - Added Winged Hussar Xin Zhao face :challenged:
 - Added Graves trailer face :gravesface:
@@ -27,7 +34,6 @@ Misc
 - Removed :vi: from berachs
 
 ## 2015-04-11 UPDATE 1
-
 Deus Ex
 - Adam Jensen face :jensen:
 - JC Denton face :denton:
