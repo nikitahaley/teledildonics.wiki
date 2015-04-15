@@ -1,5 +1,9 @@
 # Prerelease Changelog
 
+## 2015-04-15
+League of Legends
+- Changed Rengar cat to call with :rengarcat: instead of :rengar: to fix conflict in issue 2
+
 ## 2015-04-11 UPDATE 2
 
 League of Legends
