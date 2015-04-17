@@ -1,4 +1,14 @@
 # Prerelease Changelog
+## 2015-04-16
+League of Legends
+- Added wukong comic face :wukongface:
+
+Personalities
+- Added reginald face :reginald:
+- Added guinsoo face :guinsoo:
+- Added rivington face :rivington:
+- Changed "morello face" which was actually tamat to call with :tamat: instead of :morello:
+- Added morello face :morello:
 
 ## 2015-04-15 UPDATE 3
 League of Legends
