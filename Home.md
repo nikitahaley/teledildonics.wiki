@@ -1,4 +1,28 @@
 # Prerelease Changelog
+## 2015-04-17
+/tg/ shit
+- Added gonn token :gonn:
+- Added mjoll token :mjoll:
+- Added ran token :ran:
+- Added tira token :tira:
+- Added emu token :emu:
+- Added pet tokens :minerva: :groat: :goat:
+
+Personalities
+- Added aprhomoo face :aphromoo:
+- Added chaox face :chaox:
+- Added crumbzz face :crumbzz:
+- Added doublelift face :doublelift:
+- Added hotshotgg face :hotshotgg:
+- Added ironstylus face :ironstylus:
+- Added phreak face :phreak:
+- Added singsing face :singsing:
+- Added therainman face :therainman:
+- Added wildturtle face :wildturtle:
+
+Misc
+- Added clint eastwood face :eastwood:
+
 ## 2015-04-16
 League of Legends
 - Added wukong comic face :wukongface:
