@@ -22,6 +22,7 @@ Misc
 - Added hank hill face :propane:
 - Added SRS iiam :misandry:
 - Added SRS femalessss :females:
+- Added arousing jchh requested by trev :arousing:
 - Added DANK MEMES :dankmemes: (thanks jsev)
 - Added free real estate :freerealestate: (thanks jsev)
 
