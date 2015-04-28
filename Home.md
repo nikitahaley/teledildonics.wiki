@@ -7,6 +7,9 @@ League of Legends
 Dota
 - Added sniper and juggs jchh requested by trev :jesuschrist:
 
+Eve Online
+- Added helraku :helraku:
+
 Personalities
 - Added drake faces :drake:, :drake2:
 - Added kanye faces :kanye:, :kanye2:, :kanye3:
