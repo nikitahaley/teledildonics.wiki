@@ -11,11 +11,11 @@ Eve Online
 - Added helraku :helraku:
 
 Personalities
-- Added drake faces :drake:, :drake2:
+- Added temporary drake faces :drake:, :drake2:
 - Added kanye faces :kanye:, :kanye2:, :kanye3:
 - Added lil jon face :liljon:
 - Added serj face :toxicity:
-- Added theoddone face :theoddone:
+- Added temporary theoddone face :theoddone:
 
 Misc
 - Added fuccboi :fuccboi:
