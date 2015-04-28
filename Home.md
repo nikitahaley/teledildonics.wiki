@@ -1,4 +1,30 @@
 # Prerelease Changelog
+## 2015-04-28 (includes undocumented commits by JSev)
+League of Legends
+- Added hotshotgg as vi :hsggvi:
+- JE SUIS RUMBLY :rumbly:
+
+Dota
+- Added sniper and juggs jchh requested by trev :jesuschrist:
+
+Personalities
+- Added drake faces :drake:, :drake2:
+- Added kanye faces :kanye:, :kanye2:, :kanye3:
+- Added lil jon face :liljon:
+- Added serj face :toxicity:
+- Added theoddone face :theoddone:
+
+Misc
+- Added fuccboi :fuccboi:
+- Added rene descartes :descartes:, :thed:
+- Added supreme logo :supreme:
+- Added sad boys logo :sadboys:
+- Added hank hill face :propane:
+- Added SRS iiam :misandry:
+- Added SRS femalessss :females:
+- Added DANK MEMES :dankmemes: (thanks jsev)
+- Added free real estate :freerealestate: (thanks jsev)
+
 ## 2015-04-17
 /tg/ shit
 - Added gonn token :gonn:
