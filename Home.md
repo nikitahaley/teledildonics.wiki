@@ -1,4 +1,11 @@
 # Prerelease Changelog
+## 2015-06-03
+League of Legends
+- Added dragon tamer lulu comic face :dtlulu:
+
+Misc
+- The shithawks are comin bubbles :lahey:
+
 ## 2015-04-28 (includes undocumented commits by JSev)
 League of Legends
 - Added hotshotgg as vi :hsggvi:
