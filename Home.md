@@ -1,4 +1,22 @@
 # Prerelease Changelog
+## 2015-05-15
+Hearthstone
+- Added class squares. These icons are called with the class name (:priest:, :paladin:, etc.)
+- Added cabal shadowpriest square :cabal:
+- Added northshire cleric comic face :cleric:
+- Added kill command card banner :killcommand:, :skillcommand:
+- Added mind blast :mindblast:, :facepriest:, :face:
+- Added dr boom (large animated) :turn7:, :turnseven:, :drboom:
+
+The Elder Scrolls
+- Added azura comic face :muatra:
+- Added laughing aureal whores :saints:
+- Added sotha sil comic face :gears:, :sotha:
+
+Misc
+- Added bubbles face :bubbles:
+- Added clown mask and wig sprite :clown:
+
 ## 2015-05-03
 League of Legends
 - Added dragon tamer lulu comic face :dtlulu:
