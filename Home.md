@@ -1,4 +1,11 @@
 # Prerelease Changelog
+## 2015-05-26
+SA Emotes
+- Added dogbutton
+
+Misc
+- Adium definitions will now be properly updated along with the pidgin theme list starting
+
 ## 2015-05-15
 Hearthstone
 - Added class squares. These icons are called with the class name (:priest:, :paladin:, etc.)
