@@ -4,7 +4,7 @@ SA Emotes
 - Added dogbutton
 
 Misc
-- Adium definitions will now be properly updated along with the pidgin theme list starting
+- Adium definitions will now be properly updated along with the pidgin theme list starting with this revision
 
 ## 2015-05-15
 Hearthstone
