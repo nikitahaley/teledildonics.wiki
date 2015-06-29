@@ -22,6 +22,9 @@ Personalities
 - Replaced drake face with better version :drake:
 - Removed :drake2: (it was shit)
 
+Misc
+- Added myst logo :myst:
+
 ## 2015-05-26
 SA Emotes
 - Added dogbutton
