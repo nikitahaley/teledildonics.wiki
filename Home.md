@@ -1,4 +1,27 @@
 # Prerelease Changelog
+## 2015-06-28
+Dota
+- Added icefrog icon :icefrog:
+
+EVE Online
+- Added red tidi indicator :tidi: :tidired:
+- Added yellow tidi indicator :halftidi: :tidiyellow:
+
+Halo
+- Added battle rifle icon :mlg:
+
+Hearthstone
+- Added alternate hero squares :magni: :alleria: :medivh:
+- EVERYONE GET IN HERE :patron: :everyone: :getinhere:
+- Added wild magic banner :esports: :wildmagic:
+
+Personalities
+- Added dendi face :dendi:
+- Added flash face :flash:
+- Replaced theoddone face with better version :theoddone:
+- Replaced drake face with better version :drake:
+- Removed :drake2: (it was shit)
+
 ## 2015-05-26
 SA Emotes
 - Added dogbutton
