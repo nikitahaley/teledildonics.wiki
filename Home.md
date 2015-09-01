@@ -1,4 +1,13 @@
 # Prerelease Changelog
+## 2015-09-01
+Smite
+- Added god squares. These icons are called with the god name (:neith: etc) except for Ra, which is called with :smitera: to avoid conflict with Red Alliance flag.
+
+Twitch
+- Added all public Twitch emotes except KappaHD, MiniK, imGlitch, copyThis, pastaThat, and faces no one uses (:P O_o etc)
+- Added channel subscriber emotes for saintvicious, kripparian, and forsen
+- Corrected calls for existing twitch emotes, all twitch emotes will now call with correct casing OR with all lowercase (:PogChamp: would also call with :pogchamp: etc) to maintain compatibility with previous versions and with other packs that include these. The only exception is BORT, which can only call with :BORT: to avoid conflict with le ebin dreddit meme gif
+
 ## 2015-06-28
 Dota
 - Added icefrog icon :icefrog:
