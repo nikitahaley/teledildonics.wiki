@@ -1,4 +1,36 @@
 # Prerelease Changelog
+## 2016-02-04 52c8700
+General
+- Changed base to Goonswarm Federation Official Emote Pack (2016-01-31) to better reflect current SA emotes. Some emotes may have been changed or removed during this process. Original located at http://emotes.gbs.io/
+- The following emotes from Berach's Pack and JSev's Pack were used in addition to or in place of GSF emotes: :dog911: :dogc00l: :dogsiren: :dogstonk: :dukedog: :dankmemes: :kbstats: :autism: :ayylmao: :booda: :brah: :brave: :cleanhands: :dc2: :dbwalk: :dickbutt: :daftwithit: :daft: :drama: :downvote: :upvote: :euphoric: :frogmontolio: :frogmontolio2: :frogbooda: :frogh8: :montoliosiren: :montoliosiren2: :montolio: :mittanisar: :order66: :pl: :shadoo: :supersmith: :smithbrit: :sunicide: :sunsmith: :zydrine: :wordsmith: :wordsmith2: :rejectbutton: :popcorn: :parrotparty: :opsuccess: :loadsa: :frogout4: :freerealestate: :dickbutt: :diplomacy: :upvote:
+- Some square-type Teledildonics emotes have been resized to 40x40
+- Removed Samus Aran "consider the following" emote due to underuse
+- Descartes face is now called with :thedl: :thedlarge: :descarteslarge:
+- Added Descartes face crop :thed: :descartes:
+- Assman license plate replaced with higher quality and slightly larger version
+- Added two main album arts for My Beautiful Dark Twisted Fantasy in preparation for WAVES releasing on the 11th :MBDTF: :MBDTF2:
+- Changed theme name, icon, and author tags
+
+League of Legends
+- Updated champion squares to include Illaoi, Ekko, Tahm Kench, ZZ'Rot Portal, and Jhin
+- Champion squares have been resized to 40x40, Valor is unaffected for comedic reasons
+
+Smite
+- Smite god squares have been removed from the pack due to underuse and the amount of effort involved in continuing to support them
+
+Hearthstone
+- Class squares have been resized to 40x40
+
+Twitch
+- Added KappaClaus and KappaWealth
+- Added AmazHS channel emotes
+- Added IreliacarriesU channel emotes
+
+Heroes of the Storm
+- Fixed spelling of Triple Tap icon per issue #16
+
+World of Warcraft
+- Added Cleave icon per issue #12 :cleave:
 ## 2015-09-01
 Smite
 - Added god squares. These icons are called with the god name (:neith: etc) except for Ra, which is called with :smitera: to avoid conflict with Red Alliance flag.
