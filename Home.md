@@ -31,6 +31,7 @@ Heroes of the Storm
 
 World of Warcraft
 - Added Cleave icon per issue #12 :cleave:
+
 ## 2015-09-01
 Smite
 - Added god squares. These icons are called with the god name (:neith: etc) except for Ra, which is called with :smitera: to avoid conflict with Red Alliance flag.
