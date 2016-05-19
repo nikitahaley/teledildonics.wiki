@@ -1,4 +1,20 @@
 # Prerelease Changelog
+## 2016-05-18 f12d06f
+Overwatch
+- Added hero squares, called with :heroname:
+- Added hero ult icons, called with :heroult: or :ultname:
+- Added DVA emoji promotion crop :dva100:
+- Added DVA stare promotion crop :dvastare:
+- Added Genji Costanza :genjicostanza: :genjishiggy: :genjiishygddt:
+- Added GEE HANZO :geehanzo: :twodragons:
+- Added HIGH NOON :noon: :highnoon:
+- Added Mercy smug face :mercysmug:
+- Added "PLAY NICE" spray :playnice:
+- Added Reaper wizard edit :reapersense:
+- Added Soldier 76 wojak :76feel: :76feels: :76wojak:
+- Added Tracer lol :tracerlaffo:
+- Added Widowmaker smug trailer crop :widowsmug:
+
 ## 2016-02-04 52c8700
 General
 - Changed base to Goonswarm Federation Official Emote Pack (2016-01-31) to better reflect current SA emotes. Some emotes may have been changed or removed during this process. Original located at http://emotes.gbs.io/
