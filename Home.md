@@ -1,4 +1,26 @@
 # Prerelease Changelog
+## 2016-08-17 6368716
+Hearthstone
+- Added more alternate hero squares :khadgar: :morgl: :liadrin:
+- Added purify square :purify:
+- Added ONIK Medivh face :medivh2: :onik: :karazhan;
+- Original hero squares can now be called with the hero name
+
+World of Warcraft
+- Added Garrosh faces :garroshstare: :garroshlul: :garroshlul2: :corruption:
+- Added DISMANTLE :dismantle:
+- Added angry Jaina face :jaina2: :dreadlord:
+
+Twitch
+- Added missing emotes from forsenlol and Nl_kripp
+- Added KKona
+
+Misc
+- Added Jigglypuff stare per issue #18 :jigglypuff: :jiggly:
+- Added TRP motto per issue #20 :imgay:
+- Fixed missing call for NSFW scroll per issue #19 :nsfw:
+- Fixed missing emote per issue #17 :nofun:
+
 ## 2016-05-18 f12d06f
 Overwatch
 - Added hero squares, called with :heroname:
