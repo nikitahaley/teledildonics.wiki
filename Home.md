@@ -1,4 +1,25 @@
 # Prerelease Changelog
+## 2016-10-09 273fcb7
+Overwatch
+- Added McFree :mcfree:
+- Added Ana cat :anacat:
+- Added Ana square and ult icon :ana: :anault: :nanoboost:
+
+Warcraft
+- Added Garrosh MAGA :garroshmaga: :horde:
+
+Twitch
+- Added additional general Twitch emotes
+- Added missing emotes from forsenlol
+- Added emotes from Thatguytagg and raysfire
+
+/tg/ shit
+- Added some tokens
+- Added succubus emote :succubus: :28int:
+
+Misc
+- Added Joseph Joestar face :jojo:
+
 ## 2016-08-17 6368716
 Hearthstone
 - Added more alternate hero squares :khadgar: :morgl: :liadrin:
