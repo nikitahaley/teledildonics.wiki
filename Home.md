@@ -1,9 +1,17 @@
 # Prerelease Changelog
-## 2016-10-09 273fcb7
+## 2016-10-09 273fcb7 and 36bf569
 Overwatch
 - Added McFree :mcfree:
 - Added Ana cat :anacat:
 - Added Ana square and ult icon :ana: :anault: :nanoboost:
+
+Metal Gear
+- Added ocelot lebowski :prettygood: :youropinionman:
+- Added Venom Snake :venomsnake:
+- Added Naked Snake binoculars (large) :nakedsnake:
+- Added Solid Snake :solidsnake:
+- THEY PLAYED US LIKE A DAMN FIDDLE :fiddle:
+- Erection Rising Revengeance (large) :rising: :revengeance:
 
 Warcraft
 - Added Garrosh MAGA :garroshmaga: :horde:
@@ -11,7 +19,7 @@ Warcraft
 Twitch
 - Added additional general Twitch emotes
 - Added missing emotes from forsenlol
-- Added emotes from Thatguytagg and raysfire
+- Added emotes from Thatguytagg and raysfire per issue #23
 
 /tg/ shit
 - Added some tokens
@@ -19,6 +27,7 @@ Twitch
 
 Misc
 - Added Joseph Joestar face :jojo:
+- Don't be mad but Tito has bad news :badnews:
 
 ## 2016-08-17 6368716
 Hearthstone
