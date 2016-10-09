@@ -1,5 +1,5 @@
 # Prerelease Changelog
-## 2016-10-09 273fcb7 and 36bf569
+## 2016-10-09 273fcb7, 36bf569, and ee7ed98
 Overwatch
 - Added McFree :mcfree:
 - Added Ana cat :anacat:
