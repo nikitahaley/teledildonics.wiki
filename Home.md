@@ -1,4 +1,24 @@
 # Prerelease Changelog
+## 2016-11-06
+Overwatch
+- Added Sombra square and ult icon :sombra :sombrault: :emp:
+
+Warcraft
+- Added FOUR MANA SEVEN SEVEN :477:
+
+Twitch
+- Added subscriber emotes for 1FOW1, A_Seagull, BestRivenNA (for all of your swide RPing needs), Cirno_TV, and trihex
+- Added missing emotes for forsenlol
+- Added a small selection of missing emotes for nl_Kripp
+
+/tg/ shit
+- Added some SR5 tokens :jana: :june: :richert: and a reminder to stay 30 meters away from :dustoo: at all times
+- Added some PF tokens :aelia: :maraala: :maraaladog: :razina: :skeleton:
+- Added a warning to every :kobold: in talingarde
+
+Misc
+- Added thinking emoji :thinking: :thinking_face:
+
 ## 2016-10-09 273fcb7, 36bf569, and ee7ed98
 Overwatch
 - Added McFree :mcfree:
