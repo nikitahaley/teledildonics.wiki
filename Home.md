@@ -1,10 +1,13 @@
 # Prerelease Changelog
-## 2016-11-06
+## 2016-11-06 
 Overwatch
 - Added Sombra square and ult icon :sombra :sombrault: :emp:
 
 Warcraft
 - Added FOUR MANA SEVEN SEVEN :477:
+
+Smash Bros
+- Re-added Samus consider the following :consider: :ctf:
 
 Twitch
 - Added subscriber emotes for 1FOW1, A_Seagull, BestRivenNA (for all of your swide RPing needs), Cirno_TV, and trihex
