@@ -1,5 +1,5 @@
 # Prerelease Changelog
-## 2016-11-06 
+## 2016-11-06 540d79e
 Overwatch
 - Added Sombra square and ult icon :sombra :sombrault: :emp:
 
