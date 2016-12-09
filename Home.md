@@ -1,4 +1,23 @@
 # Prerelease Changelog
+## 2016-12-08 bdbfe11
+The Elder Scrolls
+- Added Fargoth face
+- Added obnoxiously large Maiq face
+
+/tg/ shit
+- Added Rayna token
+- Added Rook pixies :rook2:
+
+Misc
+- Removed :manning: and :todd: from SA emotes
+- Added Manningface :manning: :manningface:
+- Added obnoxiously large Jeff Kaplan face :jeffkaplan:
+- Added Lawrence Schick face :colonelsanders: :sanders: :colonialsanders: :schick:
+- Added DEEP LORE :lore:
+- Added Todd Howard face badge :todd: :toddhoward:
+- Added Michael Kirkbride face :kirkbride:
+- Added Shadowrun Firewing stare and eyes :firewing: :firewingeyes:
+
 ## 2016-11-06 540d79e
 Overwatch
 - Added Sombra square and ult icon :sombra :sombrault: :emp:
