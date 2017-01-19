@@ -1,4 +1,5 @@
 # Prerelease Changelog
+## 2017-01-19 11e7d44
 Star Wars
 - Added Channel Hatred :hatred: :channelhatred:
 - Palpatine face may now be called with :thesenate:
