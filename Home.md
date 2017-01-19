@@ -1,4 +1,17 @@
 # Prerelease Changelog
+Star Wars
+- Added Channel Hatred :hatred: :channelhatred:
+- Palpatine face may now be called with :thesenate:
+
+Twitch
+- Added sub emotes for DSPStanky, MOONMOON_OW, Ruwin
+- Added missing sub emotes for AmazHS, Forsenlol, IreliaCarriesU, Thatguytagg, raysfire, trihex
+- Added Better TTV LUL variants :6headLUL: :GIGALUL: :HYPERLUL: :LUL: :MEGALUL: :NEGALUL: :OMEGALUL: :PETALUL: :TERALUL: :ULTRALUL: :ULULU: :ZIGALUL: :ZULUL:
+- Existing IreliaCarriesU emotes may now be called with the :icu prefix in addition to the :butt prefix to keep backwards compatibility with older versions while still conforming to the new official channel prefix
+
+Misc
+- Added rape :rape:
+
 ## 2016-12-08 bdbfe11
 The Elder Scrolls
 - Added Fargoth face
