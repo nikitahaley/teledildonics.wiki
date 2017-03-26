@@ -1,4 +1,39 @@
 # Prerelease Changelog
+## 2017-03-25 9861c51
+A few of these additions are large, up to 100px tall.
+
+Destiny
+- Added Carl Brutananadilewski as Zavala :titan:
+
+Dota
+- Added Rylai boombox :rylai2:
+
+Jojo
+- Added old Joseph :jojo2: and Josuke faces :jojo3:
+- Added old Joseph OH MY GOD panel per #32
+- Added Dio :dio:, intensified Dio :dio2: :muda:, and Carl Brutananadilewski as Dio :dio3:
+- Added Filthy Frank as Dio :stop: :timetostop:
+- Added Dio pepe :zawarudo: :diop: :diopepe:
+- Added kekyoin :kakyoin: :kekyoin:
+
+Overwatch
+- Added Soldier 76 and his stand 「Monster Mash」 :s76:
+
+The Elder Scrolls
+- :khajiit: is :innocent: of this crime
+- Added Works On My Machine badge :works: :worksonmymachine:
+
+Misc
+- Added some cat thing :cat: (also calls from cat emoji)
+- Aspect of the Fox and thinking face now additionally call from fox and thinking emoji
+- Your autism has increased :autism2: :increased:
+- OUT FUCKING SKILLED :outskilled:
+- Added Spurdo Sparde :spurdo:
+- Added small Spurdo Sparde icon to replace discbot's nick in channels, can be manually called with :spi:
+- ETHICAL :ethical:
+- Added covers for Manos: The Hands of Fate :manos: and Stephen King's The Stand :thestand:
+- Added large VIDEO GAMES :vidya: :videogames:
+
 ## 2017-01-19 11e7d44
 Star Wars
 - Added Channel Hatred :hatred: :channelhatred:
