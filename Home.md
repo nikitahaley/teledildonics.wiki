@@ -1,3 +1,19 @@
+# Changelog
+## 2017-04-11 v1.1.0
+Destiny
+- Added faction icons :fwc: :newmonarchy: :deadorbit: :vanguard:
+- Added emblems :jaderabbit:, :innercircle:, :citywatch:, :dogball: OR :archivistseal:, :eyeofosiris: OR :flawless:
+- Added subclass emblems :sunsinger: :voidwalker: :stormcaller: :gunslinger: :shadowstalker: :bladedancer: :sunbreaker: :defender: :striker:
+- Added various perk icons: :arcblade: OR :bladedance:, :backstab:, :bethedanger: OR :trespasser:, :blink:, :blinkstrike:, :boltfromtheblue: OR :zhalo: OR :supercell:, :cauterize:, :devourer: OR :thorn:, :disintegrate:, :doublejump:, :energydrain:, :fateofallfools:, :firstcurse:, :fireborn:, :firefly:, :fistofhavoc:, :fusiongrenade:, :glide:, :goldengun:, :hammerofsol: OR :balance: OR ⚖️, :harbingerspark: OR :thebesto:, :hereafter:, :hiddenhand: OR :queenbreaker: OR :qbb:, :hivedisruptor: OR :hiveburn:, :holdingaces: OR :hawkmoon:, :icebreaker:, :invective:, :lifesupport:, :lift:, :lockdown:, :luckinthechamber: OR :litc:, :fanthehammer: OR :fanfire: OR :lastword: OR :tlw:, :multitool: OR :mida:, :novabomb:, :peregrinestrike: OR :knee:, :perpetualcharge: OR :charge:, :pocketinfinity:, :praisethesun:, :radiance:, :rewindagain: OR :rewind: OR :ntte: OR :notimetoexplain:, :runforyourlife: OR :tornbetweendimensions: OR :relicbearer:, :scorch:, :sendit:, :shadowshot:, :shouldercharge:, :sleepersimulant:, :smokegrenade:, :stormfist:, :stormtrance:, :stringofcurses: OR :badjuju: OR :juju:, :sunstrike:, :supergoodadvice: OR :sga:, :themaster: OR :nolandbeyond: OR :nlb:, :thesurvivor: OR :chaperone:, :throwingknife:, :thunderstrike:, :touchofmalice:, :touchofmercy:, :tripledouble:, :tripletap:, :unplannedreprieve: OR :telesto:, :vikingfuneral: OR :viking:, :wardofdawn:, :whirlwindcurse: OR :fallenburn:, :whitenail:, :willoflight: OR :takenburn:, :wolfpack: OR :gjally: OR :gjallarhorn:, :zenmeteor: OR :dynamite:, :laserbeam:
+- Added various medals: :andstaydown: :angeloflight: :blastshield: :cryhavoc: :doitmyself: :gutted: :hammerandtongs: :nomercy: :scorchedearth: :spacemagic: :stormbringer: :wayofthegun: :wildhunt: 
+- Added :blackhammer:
+- Added :variks: :yes:
+
+Misc
+- Added :noose:
+- Added :thonking:
+- Added :hmm: :hmmyes:
+
 # Prerelease Changelog
 ## 2017-03-25 9861c51
 A few of these additions are large, up to 100px tall.
