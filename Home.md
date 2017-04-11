@@ -9,6 +9,9 @@ Destiny
 - Added :blackhammer:
 - Added :variks: :yes:
 
+Heroes of the Storm
+- Triple Tap icon now calls with :hotstripletap:
+
 Misc
 - Added :noose:
 - Added :thonking:
