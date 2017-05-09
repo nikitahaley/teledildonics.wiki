@@ -1,4 +1,40 @@
 # Changelog
+## 2017-05-09 af64eca 2d0f528
+Blizzard Shit
+This is all starting to blend together now
+- Added HotS emoji for Valeera, Nova, Sylvanas, Brightwing, Li Li, Li-Ming, Lunara, Tyrande, and Gul'dan
+- Added Brightwing tattoo spray :bwtat:
+- Added Jaina cartoon HeyGuys spray :jaitoon: :jaiheyguys:
+- Added Kerrigan ghost tattoo spray :kerrtat:
+- Added Li-Ming paper spray :limpaper:
+- Added Li-Ming cartoon "that's where you're wrong kiddo" spray :limtoon: :limwrongkiddo: :limkiddo:
+- Added Rehgar paper spray :rehpaper:
+- Added Valla tattoo spray :valltat:
+- Added Sylvanas cartoon silence spray :sylvtoon:
+- Added Nazeebo cartoon spray :naztoon:
+- Added Terran, Protoss, and Zerg faction emblems :terran: :protoss: :zerg:
+- Added Terran Dominion emblem :terrandominion:
+- Added Raynor's Raiders emblem :terranraiders: :raynorsraiders: :raidersroll:
+- Added a cute Valeera :valeera2:
+- Added LUCIO-OHs :luccerial: :luciohs: :lucio-ohs:
+- Added Zarya bear wrestling spray :zarbear:
+- Added some retarded gnome :gnome:
+
+Metal Gear
+- Added Snake codec stare :snake:
+
+/tg/ shit
+- Added Puck porn crop token :puck: :swide2:
+- Added Magic the Gathering mana symbols :B: :U: :W: :R: :G: :X: :C:
+
+Soulcalibur
+- Added Patroklos smug face :patroklos:
+
+Misc
+- Added rainbow baby :babyrainbow: :rainbowbaby:
+- Added ok_hand emoji :ok_hand:
+- Added FUG Root Beer logo :fug: :fugbeer:
+
 ## 2017-04-11 v1.1.0
 Destiny
 - Added faction icons :fwc: :newmonarchy: :deadorbit: :vanguard:
