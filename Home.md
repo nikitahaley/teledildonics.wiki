@@ -1,6 +1,7 @@
 # Changelog
 ## 2017-05-09 af64eca 2d0f528
 Blizzard Shit
+
 This is all starting to blend together now
 - Added HotS emoji for Valeera, Nova, Sylvanas, Brightwing, Li Li, Li-Ming, Lunara, Tyrande, and Gul'dan
 - Added Brightwing tattoo spray :bwtat:
