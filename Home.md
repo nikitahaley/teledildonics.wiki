@@ -1,4 +1,12 @@
 # Changelog
+## 2017-09-24 1393076
+Twitch
+- Added ClintStevens emotes
+
+Misc
+- Added some rosie shit from issue #40
+- Fixed emoji compatibility for 👌 per issue #38
+
 ## 2017-05-09 af64eca 2d0f528
 Blizzard Shit
 
