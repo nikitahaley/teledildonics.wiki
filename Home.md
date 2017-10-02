@@ -3,6 +3,7 @@
 League of Legends
 - Added some facebook stickers :lux2: :leona2: :zilean2: :soraka2:
 - Added :sanjuro: and :tyler1: :homunculus:
+- Added Star Guardian Ahri drake meme :ahrino:
 - Added Star Guardian Jinx lewd crop :jinx2:
 
 Magic the Gathering
