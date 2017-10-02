@@ -1,4 +1,19 @@
 # Changelog
+## 2017-10-01 599652f
+League of Legends
+- Added some facebook stickers :lux2: :leona2: :zilean2: :soraka2:
+- Added :sanjuro: and :tyler1: :homunculus:
+- Added Star Guardian Jinx lewd crop :jinx2:
+
+Magic the Gathering
+- :hazoret: the pervert
+
+Misc
+- Read a :book:
+- Gucci logo :gucci:
+- Some anime shit :fucku:
+- :nothanks:
+
 ## 2017-09-24 1393076
 Twitch
 - Added ClintStevens emotes
